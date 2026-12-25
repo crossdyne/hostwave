@@ -57,6 +57,10 @@
             },
             "executor": "@angular/build:dev-server",
             "defaultConfiguration": "development",
+            "options": {
+                "host": "0.0.0.0",
+                "port": 4203
+            },
             "configurations": {
                 "production": {
                     "buildTarget": "web:build:production"
@@ -78,7 +82,8 @@
             "options": {
                 "buildTarget": "web:build",
                 "staticFilePath": "dist/apps/web/browser",
-                "spa": true
+                "spa": true,
+                "port": 4203
             }
         }
     }
