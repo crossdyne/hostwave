@@ -1,0 +1,134 @@
+# ==========================================
+# Go
+# ==========================================
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file (опционально — можно закоммитить)
+# go.work
+# go.work.sum
+
+# Go module cache
+$GOPATH/pkg/
+$GOROOT/pkg/
+~/go/pkg/
+~/go/bin/
+
+# Go build cache
+.cache/
+go-build/
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Rust / Tauri
+# ==========================================
+# Build artifacts
+target/
+**/target/
+
+# Tauri generated files
+gen/
+**/gen/
+
+# Rust debug builds
+debug/
+
+# Cargo build cache
+.cargo-cache/
+
+# Rust analyzer
+rust-analyzer/
+
+# ==========================================
+# Elixir / Phoenix
+# ==========================================
+_build/
+deps/
+*.ez
+erl_crash.dump
+.fetch
+config/*.secret.exs
+config/dev.secret.exs
+config/test.secret.exs
+config/prod.secret.exs
+priv/static/
+cover/
+test/coverage/
+priv/plts/
+*.plt
+*.plt.hash
+
+# ==========================================
+# Node.js
+# ==========================================
+node_modules/
+.pnp
+.pnp.js
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+npm-debug.log*
+*.log
+coverage/
+.nyc_output/
+.env
+.cache/
+.parcel-cache/
+
+# ==========================================
+# Angular
+# ==========================================
+.angular
+
+# ==========================================
+# Nx
+# ==========================================
+.nx/
+tmp/
+.nx/workspace-data/
+
+# ==========================================
+# Tauri builds (optional — если не хотите коммитить бинарники)
+# ==========================================
+*.deb
+*.AppImage
+*.rpm
+*.msi
+*.dmg
+*.app
+*.apk
+*.aab
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
