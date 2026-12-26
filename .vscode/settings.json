@@ -2,8 +2,11 @@
     "cSpell.words": [
         "addgroup",
         "adduser",
+        "ecto",
         "hostwave",
+        "ldflags",
         "libstdc",
-        "rebar"
+        "rebar",
+        "trimpath"
     ]
 }

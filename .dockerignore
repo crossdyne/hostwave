@@ -1,4 +1,12 @@
-_build
-deps
-.elixir_ls
-test
+# VCS
+.git
+.github
+
+# Elixir
+**/_build
+**/deps
+**/.elixir_ls
+**/test
+
+*.env
+!*.env.example

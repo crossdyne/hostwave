@@ -3,3 +3,8 @@ services:
     build:
       context: ./server
     image: hostwave-server:local
+  agent:
+    build:
+      context: .
+      dockerfile: agents/host/Dockerfile
+    image: hostwave-agent:local

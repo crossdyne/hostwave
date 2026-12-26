@@ -8,3 +8,11 @@ services:
     network_mode: bridge
     ports:
       - 127.0.0.1:4000:4000
+  
+  agent:
+    image: hostwave-agent:local
+    container_name: hostwave-agent
+    restart: unless-stopped
+    env_file:
+      - agent.env
+    network_mode: bridge
