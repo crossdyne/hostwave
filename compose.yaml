@@ -4,7 +4,7 @@ services:
     container_name: hostwave-server
     restart: unless-stopped
     env_file:
-      - .env
+      - server.env
     network_mode: bridge
     ports:
       - 127.0.0.1:4000:4000
