@@ -1,4 +1,12 @@
 services:
+  web:
+    image: hostwave-web:local
+    container_name: hostwave-web
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - 127.0.0.1:1010:80
+
   server:
     image: hostwave-server:local
     container_name: hostwave-server
