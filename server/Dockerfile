@@ -6,12 +6,12 @@ WORKDIR /app
 
 RUN mix local.hex --force && mix local.rebar --force
 
-COPY mix.exs mix.lock ./
+COPY server/mix.exs server/mix.lock ./
 RUN mix deps.get
 
-COPY config config
-COPY lib lib
-COPY priv priv
+COPY server/config ./config
+COPY server/lib ./lib
+COPY server/priv ./priv
 
 RUN mix deps.compile && mix compile
 
