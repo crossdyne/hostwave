@@ -1,5 +1,13 @@
 {
     "cSpell.words": [
-        "hostwave"
+        "addgroup",
+        "adduser",
+        "ecto",
+        "hostwave",
+        "ldflags",
+        "libstdc",
+        "rebar",
+        "Tauri",
+        "trimpath"
     ]
 }

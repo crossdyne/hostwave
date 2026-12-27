@@ -1,0 +1,18 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    image: hostwave-web:local
+
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    image: hostwave-server:local
+    
+  agent:
+    build:
+      context: .
+      dockerfile: agents/host/Dockerfile
+    image: hostwave-agent:local

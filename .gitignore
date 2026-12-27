@@ -93,7 +93,7 @@ npm-debug.log*
 *.log
 coverage/
 .nyc_output/
-.env
+*.env
 .cache/
 .parcel-cache/
 

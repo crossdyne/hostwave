@@ -1,0 +1,36 @@
+# VCS
+.git
+.github
+
+# IDE
+.vscode
+.idea
+
+# Elixir
+**/_build
+**/deps
+**/.elixir_ls
+**/test
+
+# Go
+**/vendor
+
+# Angular / Node
+node_modules
+**/node_modules
+dist
+**/dist
+.angular
+**/.angular
+.nx
+
+# Tauri
+apps/native
+
+*.env
+!*.env.example
+
+# Docker-files
+Dockerfile
+**/Dockerfile
+compose*.yaml
