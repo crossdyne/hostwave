@@ -9,5 +9,6 @@
         "rebar",
         "Tauri",
         "trimpath"
-    ]
+    ],
+    "elixirLS.projectDir": "server"
 }
