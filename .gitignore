@@ -75,6 +75,7 @@ test/coverage/
 priv/plts/
 *.plt
 *.plt.hash
+*.elixir_ls
 
 # ==========================================
 # Node.js
